@@ -27,6 +27,7 @@ The user can filter the result according to a specific field. After clicking the
 desired click-box, a drop menu appears with possible values for that field
 
 ![Filtering Options Values](http://i.imgur.com/HI1bfov.png)
+
 After choosing the desired value from the drop menu, the table automatically refreshes:
 
 ![Table Results Filterd](http://i.imgur.com/HI1bfov.png)
