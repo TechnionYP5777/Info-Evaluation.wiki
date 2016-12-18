@@ -2,7 +2,7 @@
 ![Initial Screen](http://i.imgur.com/HI1bfov.png)
 
 The initial screen allows the user to enter a query, after clicking the "Search"
-button a list of possible answers appears
+button a list of possible results appears
 
 
 ![Table Results Refreshed](http://i.imgur.com/HI1bfov.png)
