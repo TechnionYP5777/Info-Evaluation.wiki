@@ -1,5 +1,5 @@
 # Main screen:
-![Initial Screen](http://i.imgur.com/HI1bfov.png)
+![Initial Screen](https://github.com/TechnionYP5777/Info-Evaluation/blob/master/intial_window.png)
 
 The initial screen allows the user to enter a query, after clicking the "Search"
 button a list of possible results appears
@@ -7,11 +7,10 @@ button a list of possible results appears
 
 ![Table Results Refreshed](http://i.imgur.com/HI1bfov.png)
 
-
 ***
 
 ## Sorting options
-![Sorting Options](http://i.imgur.com/HI1bfov.png)
+![Sorting Options](https://github.com/TechnionYP5777/Info-Evaluation/blob/master/sort_window.png)
 
 The user can sort the result according to a specific field. After clicking the 
 desired click-box, the results automatically refreshes:
@@ -21,7 +20,7 @@ desired click-box, the results automatically refreshes:
 ***
 
 ## Filtering options
-![Filtering Options](http://i.imgur.com/HI1bfov.png)
+![Filtering Options](https://github.com/TechnionYP5777/Info-Evaluation/blob/master/filter_window.png)
 
 The user can filter the result according to a specific field. After clicking the 
 desired click-box, a drop menu appears with possible values for that field
