@@ -27,7 +27,7 @@ desired click-box, a drop menu appears with possible values for that field
 
 ![Filtering Options Values](https://raw.githubusercontent.com/TechnionYP5777/Info-Evaluation/master/filter_options_window.png)
 
-After choosing the desired value from the drop menu, the table automatically refreshes:
+After choosing the desired value from the drop menu and clicking the "Search" button, the table automatically refreshes:
 
 ![Table Results Filterd](https://github.com/TechnionYP5777/Info-Evaluation/blob/master/filter_result_window.png)
 
