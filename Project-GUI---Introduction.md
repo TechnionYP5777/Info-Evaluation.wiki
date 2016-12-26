@@ -25,7 +25,7 @@ desired click-box and clicking "Search" button, the results automatically refres
 The user can filter the result according to a specific field. After clicking the 
 desired click-box, a drop menu appears with possible values for that field
 
-![Filtering Options Values](https://github.com/TechnionYP5777/Info-Evaluation/blob/master/filter_options_window.png)
+![Filtering Options Values](https://raw.githubusercontent.com/TechnionYP5777/Info-Evaluation/master/filter_options_window.png)
 
 After choosing the desired value from the drop menu, the table automatically refreshes:
 
