@@ -1,3 +1,5 @@
+We've come up with this features to be implemented for this sprint, and divided them into 2 parts:
+
 GUI:
 - Adding scrolling support to the results table.
 - Right click on date and reason will filter the results by its content.
