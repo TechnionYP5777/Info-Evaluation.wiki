@@ -6,6 +6,8 @@ GUI:
 - Right click on name will pop up a window having 2 options:
  filter by this name and show a personal info screen using Wiki Databases(DBPedia).
 - Support filtering by value given in autocomplete textbox.
+- move search button to same line with filter and sort checkboxes. 
+
 
 DB:
 - switch server to a cloud one.
