@@ -60,7 +60,7 @@ In order to add this tool to the project add the dependency below to the pom.xml
     <modelVersion>4.0.0</modelVersion>
 </dependency>
 
-## useful methods
+## useful methods:
 
 ###The Enum Wiki.Gender
   	valueOf(java.lang.String name)
