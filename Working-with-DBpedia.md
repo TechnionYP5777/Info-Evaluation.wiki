@@ -43,3 +43,4 @@ The query:
  SELECT ?name ?birth ?death ?person WHERE {      ?person dbo:birthPlace :Haifa .      ?person dbo:birthDate ?birth .      ?person foaf:name ?name .      ?person dbo:deathDate ?death .      FILTER (?birth < "1930-01-01"^^xsd:date) . } ORDER BY ?name
 
 The results:
+![](https://cloud.githubusercontent.com/assets/23153327/24586958/3f50b29e-17b5-11e7-85e8-d6fdcec3e42d.png)
