@@ -33,3 +33,13 @@ DBpedia has some advantages and disadvantages that we took under consideration:
 
 In order to enjoy the advantages and avoid the disadvantages, we will combine both ways of extracting Wikipedia data.
 If we have a DBpedia entry, we can use The property "wikiPgeID" in order to get the appropriate Wikipedia entry.
+
+# How the extraction is done?
+
+We will now show 2 examples of queries and their results:
+### People who were born in Haifa before 1930:
+
+The query:
+ SELECT ?name ?birth ?death ?person WHERE {      ?person dbo:birthPlace :Haifa .      ?person dbo:birthDate ?birth .      ?person foaf:name ?name .      ?person dbo:deathDate ?death .      FILTER (?birth < "1930-01-01"^^xsd:date) . } ORDER BY ?name
+
+The results:
