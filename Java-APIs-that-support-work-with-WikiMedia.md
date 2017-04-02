@@ -63,7 +63,7 @@ In order to add this tool to the project add the dependency below to the pom.xml
 ## useful methods:
 
 ###The Enum Wiki.Gender
-  	valueOf(java.lang.String name)
+    valueOf(java.lang.String name)
 Returns the enum constant of this type with the specified name. 
     	values()
 Returns an array containing the constants of this enum type, in the order they are declared.
