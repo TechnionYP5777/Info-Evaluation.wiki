@@ -28,8 +28,8 @@ DBpedia has some advantages and disadvantages that we took under consideration:
 - The data in DBpedia is stored under labels which can save us some analysis work and let us focus on the massive NLP missions.
 
 ## Disadvantages
--Not all the data from the Wikipedia entry is stored in the dataset.
--The DBpedia is updated only once a year, so some of the information may be irrelevant.
+- Not all the data from the Wikipedia entry is stored in the dataset.
+- The DBpedia is updated only once a year, so some of the information may be irrelevant.
 
 In order to enjoy the advantages and avoid the disadvantages, we will combine both ways of extracting Wikipedia data.
 If we have a DBpedia entry, we can use The property "wikiPgeID" in order to get the appropriate Wikipedia entry.
