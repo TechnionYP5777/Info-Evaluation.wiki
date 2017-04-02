@@ -44,3 +44,17 @@ The query:
 
 The results:
 ![](https://cloud.githubusercontent.com/assets/23153327/24586958/3f50b29e-17b5-11e7-85e8-d6fdcec3e42d.png)
+
+### Musicians who were born in Holon:
+
+The query:
+SELECT ?name ?birth ?description ?person WHERE {
+      ?person a dbo:MusicalArtist .
+      ?person dbo:birthPlace :Holon .
+      ?person dbo:birthDate ?birth .
+      ?person foaf:name ?name .
+      ?person rdfs:comment ?description .
+      FILTER (LANG(?description) = 'en') . 
+
+The results:
+![](https://cloud.githubusercontent.com/assets/23153327/24586990/054ca494-17b6-11e7-8351-c80bf3839a2f.png)
