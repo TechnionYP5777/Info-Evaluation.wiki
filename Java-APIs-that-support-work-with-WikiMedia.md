@@ -99,7 +99,7 @@ Parses out the first group of matching text, based on specified regex.
 static java.lang.String	parseTemplateFromPage(java.lang.String text, java.lang.String template, boolean redirects, Wiki wiki)
 Parses out the first instance of a template from a body of text, based on specified template.
 
-##class org.wikipedia.servlets.XWikiLinksearch
+## class org.wikipedia.servlets.XWikiLinksearch
 
 fields:
 static Wiki[]	importantwikis 
