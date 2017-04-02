@@ -53,7 +53,6 @@ This function returns the number of the specific section.
 ### getting started
 In order to add this tool to the project add the dependency below to the pom.xml file:
 
-
 <dependency
     <groupId>org.wikipedia</groupId>
     <artifactId>wiki-java</artifactId>
