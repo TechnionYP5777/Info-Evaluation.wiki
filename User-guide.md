@@ -5,7 +5,7 @@
 * Maven command line
 * npm
 * Git
-* node.js - can be download from [here](http://nodejs.org/)
+* node.js - you can download from [here](http://nodejs.org/)
 
 ## What should you do?
 ### Installing
