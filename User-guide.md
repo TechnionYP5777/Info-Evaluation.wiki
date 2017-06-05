@@ -13,7 +13,7 @@
 * Open the terminal in Info-Evaluation/GUI and run the following:
 * * `$ sudo npm install -g cordova` 
 * * `$ sudo npm install -g ionic`
-* * `$ npm install -g bower`
+* * `$ sudo npm install -g bower`
 * * `$ bower install ionic-material`
 * * `$ bower install robotodraft`
 
