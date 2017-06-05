@@ -5,7 +5,7 @@
 * Maven command line
 * npm
 * Git
-* node.js - you can download from [here](http://nodejs.org/)
+* node.js version 6.10.3- you can download from [here](http://nodejs.org/)
 
 ## What should you do?
 ### Installing
@@ -20,5 +20,5 @@
 ### Running the project
 * Open the terminal in the Info-Evaluation folder and run 
 `$ mvn spring-boot:run`
-* Open the terminal in Info-Evaluation/GUI and run
+* Open another terminal window in Info-Evaluation/GUI and run
 `$ ionic serve`
