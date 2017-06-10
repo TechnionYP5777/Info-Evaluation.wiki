@@ -5,7 +5,7 @@
 * Maven command line
 * npm
 * Git
-* node.js version LTS - you can download from [here](http://nodejs.org/)
+* node.js LTS - you can download from [here](http://nodejs.org/)
 
 ## What should you do?
 ### Installing
