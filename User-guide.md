@@ -17,6 +17,8 @@
 * * `$ sudo npm install -g bower`
 * * `$ bower install ionic-material`
 * * `$ bower install robotodraft`
+* * `$ sudo npm install`
+* * `$ bower install`
 * * `$ sudo npm uninstall --save-dev gulp-sass`
 * * `$ sudo npm install --save-dev gulp-sass@2`
 
