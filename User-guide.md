@@ -23,7 +23,4 @@
 * * `$ sudo npm install --save-dev gulp-sass@2`
 
 ### Running the project
-* Open the terminal in the Info-Evaluation folder and run 
-`$ mvn spring-boot:run`
-* Open another terminal window in Info-Evaluation/GUI and run
 `$ ionic serve`
