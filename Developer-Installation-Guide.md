@@ -10,6 +10,9 @@
   `sudo apt install maven`
 
 * Git <br/>
+  Install using the following commands: <br/>
+   `sudo apt-get update ` <br/>
+    `sudo apt-get install git`
   
 * node.js LTS <br/>
   Install using the following command: <br/>
