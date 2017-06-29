@@ -1,15 +1,19 @@
 # Info-Evaluation installation guide
 
 ## Requirements
-* Jdk 8 : 
-  Install using the following command:
- 'sudo apt install git'
-* Maven command line
-  Install using the following command:
-  'sudo apt install maven'
-* Git
-* node.js LTS - you can download from [here](http://nodejs.org/)
+* Jdk 8 : <br/>
+  Install using the following command: <br/>
+  `sudo apt install git`
 
+* Maven command line <br/>
+  Install using the following command: <br/>
+  `sudo apt install maven`
+
+* Git <br/>
+  
+* node.js LTS <br/>
+  Install using the following command: <br/>
+  `sudo apt install nodejs-legacy`
 ## What should you do?
 ### Installing
 * Clone the project
