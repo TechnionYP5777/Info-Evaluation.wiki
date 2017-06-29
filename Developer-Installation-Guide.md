@@ -1,9 +1,12 @@
 # Info-Evaluation installation guide
 
 ## Requirements
-* Jdk 8
+* Jdk 8 : 
+  Install using the following command:
+ 'sudo apt install git'
 * Maven command line
-* npm
+  Install using the following command:
+  'sudo apt install maven'
 * Git
 * node.js LTS - you can download from [here](http://nodejs.org/)
 
