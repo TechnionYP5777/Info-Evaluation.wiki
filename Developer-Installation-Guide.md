@@ -17,6 +17,10 @@
 * node.js LTS <br/>
   Install using the following command: <br/>
   `sudo apt install nodejs-legacy`
+
+* npm <br/>
+  Install using the following command: <br/>
+  `sudo apt install npm`
 ## What should you do?
 ### Installing
 * Clone the project
