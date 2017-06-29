@@ -32,6 +32,7 @@
 *  **IMPORTANT** : Open the terminal in `Info-Evaluation/GUI` and run the following:
 * * `$ sudo npm install -g cordova` 
 * * `$ sudo npm install -g ionic`
+* * `sudo npm install --save-dev --save-exact @ionic/cli-plugin-ionic1@latest`
 * * `$ sudo npm install -g bower`
 * * `$ bower install ionic-material`
 * * `$ bower install robotodraft`
@@ -39,6 +40,7 @@
 * * `$ bower install`
 * * `$ sudo npm uninstall --save-dev gulp-sass`
 * * `$ sudo npm install --save-dev gulp-sass@2`
-
+* * ` sudo npm install --save-dev --save-exact @ionic/cli-plugin-gulp@latest`
+* * `sudo npm rebuild node-sass`
 ### Running the project
 `$ ionic serve`
