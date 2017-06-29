@@ -25,7 +25,7 @@
 ### Installing
 * Clone the project
 * download the [config file](https://goo.gl/LaAujg) and put it in `src/infoeval/main/WikiData` folder
-* Open the terminal in Info-Evaluation/GUI and run the following:
+*  **IMPORTANT** : Open the terminal in `Info-Evaluation/GUI` and run the following:
 * * `$ sudo npm install -g cordova` 
 * * `$ sudo npm install -g ionic`
 * * `$ sudo npm install -g bower`
