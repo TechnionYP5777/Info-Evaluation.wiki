@@ -13,10 +13,14 @@
   Install using the following commands: <br/>
    `sudo apt-get update ` <br/>
     `sudo apt-get install git`
+* Curl <br/>
+  Install using the following command: <br/>
+  `sudo apt install curl`
   
 * node.js LTS <br/>
-  Install using the following command: <br/>
-  `sudo apt install nodejs-legacy`
+  Install using the following commands: <br/>
+  `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+  sudo apt-get install -y nodejs`
 
 * npm <br/>
   Install using the following command: <br/>
