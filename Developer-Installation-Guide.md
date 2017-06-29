@@ -1,7 +1,7 @@
-# Info-Evaluation installation guide
+# Info-Evaluation Developer installation guide
 
 ## Requirements
-* Jdk 8 : <br/>
+* JDK 8 : <br/>
   Install using the following command: <br/>
   `sudo apt install git`
 
