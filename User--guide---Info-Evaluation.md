@@ -1,5 +1,5 @@
 **Info-Evaluation is an android app which you can download from here:** <br/>
-[Download](https://drive.google.com/open?id=0B51agNPfjtjhR1lyc1hTaTVMaWM) <br/> <br/>
+[Download](https://drive.google.com/open?id=0B51agNPfjtjhWUx5eFdHeGQ3clk) <br/> <br/>
 **Important:**
 In order to use tha app you have to connect to the Technion network, students wi-fi for instance.
 # How to use the app?
