@@ -8,4 +8,4 @@ http://imgur.com/IZ99CaO , i think the message can more intuitive ... (https://g
 open Nice to have issue (https://github.com/TechnionYP5777/Info-Evaluation/issues/297)
 * checked Born Before - worked perfectly ! http://imgur.com/gHKmpJd
 * got to Awards , apparently i didn't win anything .. also found wrong message (https://github.com/TechnionYP5777/Info-Evaluation/issues/303)
- 
+ * add new quary , some worked http://imgur.com/ta7VgD8 , some dont... http://imgur.com/GGP7szy (https://github.com/TechnionYP5777/Info-Evaluation/issues/308)
