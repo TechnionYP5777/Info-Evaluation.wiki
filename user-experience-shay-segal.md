@@ -1,0 +1,7 @@
+my experience: (updated)
+* installed the app through the link,
+* the app look really beautiful:
+http://imgur.com/GhED06z
+* noticed issue of connected only through technion net:
+http://imgur.com/IZ99CaO , i think the message can more intuitive ... (https://github.com/TechnionYP5777/Info-Evaluation/issues/292#issuecomment-312481876)
+
