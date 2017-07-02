@@ -28,7 +28,6 @@
 ## What should you do?
 ### Installing
 * Clone the project
-* download the [config file](https://goo.gl/LaAujg) and put it in `src/infoeval/main/WikiData` folder
 *  **IMPORTANT** : Open the terminal in `Info-Evaluation/GUI` and run the following:
 * * `$ sudo npm install -g cordova` 
 * * `$ sudo npm install -g ionic`
