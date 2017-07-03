@@ -24,4 +24,4 @@ Also, you can see all the bugs I reported in the Issues part under my username a
 ##Day 2 Conclusions:
 The new release that was updated fixed most of the bugs I reported on which is great.
 I didn't find any new bugs.
-The bugs that I reported on and haven't been fixed as far as I see are 1,2,4,6
+The bugs that I reported on and haven't been fixed as far as I see are 2,4,6
