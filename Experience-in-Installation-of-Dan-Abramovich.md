@@ -18,7 +18,7 @@ Born Before Section - not showing any result for some countries:
 Ugly error message when there's no internet connection:
 ![](https://user-images.githubusercontent.com/23084703/27791152-53ed9c32-5ffc-11e7-9297-8ca124532c2e.png)
 
-### Suggestion For Improvment
+### Suggestions For Improvment
 Immigrated Section - now it shows random people that are probably not relevant for everyone, so you can add filters (like Place, Age, Proffesion etc.).<br>
 Same Occupation Section - same as the above (add filtes).<br>
 The "+" button is not very intuitive. 
