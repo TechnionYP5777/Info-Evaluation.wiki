@@ -13,3 +13,5 @@ open Nice to have issue (https://github.com/TechnionYP5777/Info-Evaluation/issue
 * Tried query not from example and worked ! http://imgur.com/MfaMNR4
 
 ## day 2:
+* installed the new version
+* seems that every thing work ok now , no crashes like yesterday seems you consider my comments 👍 
