@@ -17,3 +17,13 @@ open Nice to have issue (https://github.com/TechnionYP5777/Info-Evaluation/issue
 * seems that every thing work ok now , no crashes like yesterday seems you consider my comments 👍 
 * found that case : (https://github.com/TechnionYP5777/Info-Evaluation/issues/314)
 * tried landscape mode : (http://imgur.com/a/1f0EZ) 
+
+** didn't found any other issue so thats it...
+## opinion: its seems you invested a lot of time and effort  in this project, the apps is very nice and worked very good. 
+as an ionic project member i appreciate your app functionality on a mobile device.
+thing i would change/add if i had time : 
+* the ability to be use the app from outside net,
+* more default queries 
+* may be (if i had a lot of time ;) ) build independent db and use it 
+It was my honer to be your tester , good luck ! 👍 
+![bitmoji](https://render.bitstrips.com/v2/cpanel/9635657-204257602_3-s4-v1.png?transparent=1&palette=1&width=246)
