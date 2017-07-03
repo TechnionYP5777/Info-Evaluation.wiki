@@ -28,4 +28,5 @@ thing i would change/add if i had time :
 * more default queries 
 * may be (if i had a lot of time ;) ) build independent db and use it 
 It was my honer to be your tester , good luck ! 👍 
+
 ![bitmoji](https://render.bitstrips.com/v2/cpanel/9635657-204257602_3-s4-v1.png?transparent=1&palette=1&width=246)
