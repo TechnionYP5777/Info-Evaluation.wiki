@@ -19,7 +19,9 @@ open Nice to have issue (https://github.com/TechnionYP5777/Info-Evaluation/issue
 * tried landscape mode : (http://imgur.com/a/1f0EZ) 
 
 ** didn't found any other issue so thats it...
-## opinion: its seems you invested a lot of time and effort  in this project, the apps is very nice and worked very good. 
+## opinion:
+
+its seems you invested a lot of time and effort  in this project, the apps is very nice and worked very good. 
 as an ionic project member i appreciate your app functionality on a mobile device.
 thing i would change/add if i had time : 
 * the ability to be use the app from outside net,
