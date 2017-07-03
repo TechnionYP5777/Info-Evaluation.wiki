@@ -15,3 +15,4 @@ open Nice to have issue (https://github.com/TechnionYP5777/Info-Evaluation/issue
 ## day 2:
 * installed the new version
 * seems that every thing work ok now , no crashes like yesterday seems you consider my comments 👍 
+* found that case : (https://github.com/TechnionYP5777/Info-Evaluation/issues/314)
