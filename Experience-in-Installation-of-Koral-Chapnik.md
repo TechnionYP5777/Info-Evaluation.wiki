@@ -17,7 +17,14 @@ The use cases I've run is:
 4. Awards: 
    * trying to show results with empty string shows missing input massage - good.
    * inserting 1123 in the name field shows illegal input massage - good.
-   * 
+   * inserting "koral" shows Ambiguity massage and let me choose from all the options and pressing on Alexander Koral there is a fetching error which shouldn't be
+5. Arrests: 
+   * when inserting "non marley" there was a spelling error massage - good
+   * when inserting "bob marley" there is results - good
+6. Search for info:
+   * missing input - shows relevant massage
+   * inserting arbitrary letters shows input error - good
+   * inserting performer, shakira shows the results - good
 
 # Bugs
 opened relevant issues:
@@ -25,4 +32,4 @@ opened relevant issues:
 2. when entering to Born Before and inserting Hebrew characters in all the fields there is still missing input massage instead of illegal input massage : #323
 3. headers are cut: #317
 4. half spinner in "show more information" option:#304
-5.  
+5. when inserting "koral" in Awards section and pressing on Alexander Koral there is a fetching error : #324
