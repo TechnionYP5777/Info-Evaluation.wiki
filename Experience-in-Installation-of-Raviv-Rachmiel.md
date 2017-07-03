@@ -20,3 +20,8 @@ https://www.dropbox.com/s/xumtx3uiiw0gs18/Screenshot%202017-07-02%2013.44.02.png
 8. When looking for a person with the correct name but no arrests - says I have a typo instead of showing a no arrests window - i.e, this is what I get when looking for myself, Raviv Rachmiel: https://www.dropbox.com/s/shq2n6xjcfhvdaz/Screenshot%202017-07-02%2014.10.40.png?dl=0
 
 Also, you can see all the bugs I reported in the Issues part under my username as an Author
+
+##Day 2 Conclusions:
+The new release that was updated fixed most of the bugs I reported on which is great.
+I didn't find any new bugs.
+The bugs that I reported on and haven't been fixed as far as I see are 1,2,4,6
