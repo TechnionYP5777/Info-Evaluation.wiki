@@ -33,3 +33,7 @@ opened relevant issues:
 3. headers are cut: #317
 4. half spinner in "show more information" option:#304
 5. when inserting "koral" in Awards section and pressing on Alexander Koral there is a fetching error : #324
+
+# Main Conclusions
+* Nice GUI design, maybe too much colorful, and very nice animations any layout.
+* Don't see any advantage over regular search in Wikipedia
